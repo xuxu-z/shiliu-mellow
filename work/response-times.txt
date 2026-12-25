@@ -1,0 +1,10 @@
+20 Hz right, left and high contacts at 9.30 s
+20 Hz stroke triggered at 0.150 s
+30 Hz right, left and high contacts at 9.33 s
+30 Hz stroke triggered at 0.167 s
+60 Hz right, left and high contacts at 9.37 s
+60 Hz stroke triggered at 0.150 s
+90 Hz right, left and high contacts at 9.38 s
+90 Hz stroke triggered at 0.156 s
+120 Hz right, left and high contacts at 9.38 s
+120 Hz stroke triggered at 0.150 s
